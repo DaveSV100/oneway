@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /cuenta
+Disallow: /negocios/
+Disallow: /invitacion/
+Disallow: /r/
+Disallow: /c/
+Disallow: /q/
+Disallow: /link/
+Disallow: /entrar
+Disallow: /registro
+
+Sitemap: https://www.infinistart.com/sitemap.xml
