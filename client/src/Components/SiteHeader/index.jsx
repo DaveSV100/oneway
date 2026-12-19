@@ -50,6 +50,12 @@ const SiteHeader = () => {
             </li>
           ))}
           <li>
+            {/* Served by the InfiniStart app (vercel.json), not by this SPA. */}
+            <a href="/marketing-con-ia" onClick={() => setMenuOpen(false)}>
+              Marketing con IA
+            </a>
+          </li>
+          <li>
             <Link
               to={`${pathname}#contacto`}
               className="ai-btn ai-btn--primary ai-btn--sm"

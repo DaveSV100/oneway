@@ -29,6 +29,11 @@
     { "source": "/brand/:path*", "destination": "https://infinistart.vercel.app/brand/:path*" },
     { "source": "/icon.svg", "destination": "https://infinistart.vercel.app/icon.svg" },
     { "source": "/apple-icon.png", "destination": "https://infinistart.vercel.app/apple-icon.png" },
+    { "source": "/marketing-con-ia", "destination": "https://infinistart.vercel.app/marketing-con-ia" },
+    { "source": "/marketing-con-ia/:path*", "destination": "https://infinistart.vercel.app/marketing-con-ia/:path*" },
+    { "source": "/.well-known/oauth-authorization-server", "destination": "https://infinistart.vercel.app/.well-known/oauth-authorization-server" },
+    { "source": "/.well-known/oauth-protected-resource/:path*", "destination": "https://infinistart.vercel.app/.well-known/oauth-protected-resource/:path*" },
+    { "source": "/.well-known/oauth-protected-resource", "destination": "https://infinistart.vercel.app/.well-known/oauth-protected-resource" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

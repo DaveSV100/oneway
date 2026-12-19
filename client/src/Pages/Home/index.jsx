@@ -365,6 +365,29 @@ const Home = () => {
           </div>
         </section>
 
+        <section id="marketing-ia" className="ai-section ai-section--dark">
+          <div className="ai-container">
+            <div className="ai-heading ai-reveal">
+              <p className="ai-kicker">Nuevo · Agente de marketing con IA</p>
+              <h2>Tus redes sociales, al día sin esfuerzo</h2>
+              <p>
+                Un agente de inteligencia artificial crea las publicaciones de tu negocio para Facebook, Instagram, TikTok y
+                WhatsApp: imágenes, carruseles, videos y textos listos para publicar. Desde $299 al mes, con 7 días gratis.
+              </p>
+            </div>
+            <div className="ai-hero_actions ai-reveal">
+              {/* Served by the InfiniStart app (vercel.json), not by this SPA. */}
+              <a href="/marketing-con-ia" className="ai-btn ai-btn--primary">
+                Probar 7 días gratis
+                <ArrowRightIcon />
+              </a>
+              <a href="/marketing-con-ia#planes" className="ai-btn ai-btn--ghost">
+                Ver planes
+              </a>
+            </div>
+          </div>
+        </section>
+
         <section id="servicios" className="ai-section">
           <div className="ai-container">
             <div className="ai-heading ai-reveal">
