@@ -1,49 +1,52 @@
+/* Azul profundo: the same values as the InfiniStart app (src/app/globals.css there). */
 :root {
   --ai-bg: #ffffff;
-  --ai-bg-muted: #f6f6f4;
+  --ai-bg-muted: #f1f5f8;
   --ai-surface: #ffffff;
-  --ai-text: #0c0c0d;
-  --ai-text-2: #5a5b60;
-  --ai-border: #e6e6e3;
-  --ai-accent: #dc0100;
-  --ai-accent-hover: #b80100;
-  --ai-accent-soft: rgba(220, 1, 0, 0.08);
+  --ai-text: #07222e;
+  --ai-text-2: #4f6570;
+  --ai-border: #dce6eb;
+  --ai-accent: #0e7294;
+  --ai-accent-hover: #0b5e7b;
+  --ai-accent-soft: #e1f1f7;
   --ai-on-accent: #ffffff;
-  --ai-ok: #1a9f53;
-  --ai-dark-bg: #0c0c0d;
-  --ai-dark-text: #f4f4f3;
-  --ai-dark-text-2: #a3a4a8;
-  --ai-dark-border: #2a2a2d;
-  --ai-bubble-user: #f0f0ee;
-  --ai-bubble-ai: #0c0c0d;
+  --ai-ok: #0b7a53;
+  --ai-dark-bg: #072c3b;
+  --ai-dark-text: #ffffff;
+  --ai-dark-text-2: #c9dde6;
+  --ai-dark-border: #1b4354;
+  --ai-bubble-user: #eaf0f4;
+  --ai-bubble-ai: #072c3b;
   --ai-bubble-ai-text: #ffffff;
-  --ai-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.18);
-  --ai-select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%235a5b60' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5l5 5 5-5'/%3E%3C/svg%3E");
-  --ai-phone-frame: #0c0c0d;
+  --ai-shadow: 0 30px 80px -30px rgba(7, 34, 46, 0.22);
+  --ai-select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%234f6570' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5l5 5 5-5'/%3E%3C/svg%3E");
+  --ai-phone-frame: #07222e;
+  --ai-logo: #1486ac;
   --ai-radius: 18px;
+  --ai-radius-btn: 12px;
   --ai-nav-h: 68px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ai-bg: #0b0b0c;
-    --ai-bg-muted: #121214;
-    --ai-surface: #161618;
-    --ai-text: #f2f2f1;
-    --ai-text-2: #a1a2a7;
-    --ai-border: #26262a;
-    --ai-accent: #ff3b30;
-    --ai-accent-hover: #ff5a50;
-    --ai-accent-soft: rgba(255, 59, 48, 0.12);
-    --ai-ok: #34c26f;
-    --ai-dark-bg: #161618;
-    --ai-dark-border: #2c2c30;
-    --ai-bubble-user: #232326;
-    --ai-bubble-ai: #f2f2f1;
-    --ai-bubble-ai-text: #0b0b0c;
+    --ai-bg: #0a1419;
+    --ai-bg-muted: #0d1a20;
+    --ai-surface: #111f26;
+    --ai-text: #e8f1f5;
+    --ai-text-2: #93a9b4;
+    --ai-border: #22363f;
+    --ai-accent: #3db4da;
+    --ai-accent-hover: #7fd0ec;
+    --ai-accent-soft: #123240;
+    --ai-on-accent: #04202b;
+    --ai-ok: #4cc79a;
+    --ai-bubble-user: #1a2c35;
+    --ai-bubble-ai: #123b4b;
+    --ai-bubble-ai-text: #e8f6fb;
     --ai-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.6);
-    --ai-select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23a1a2a7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5l5 5 5-5'/%3E%3C/svg%3E");
-    --ai-phone-frame: #2c2c30;
+    --ai-select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2393a9b4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5l5 5 5-5'/%3E%3C/svg%3E");
+    --ai-phone-frame: #22363f;
+    --ai-logo: #3db4da;
   }
 }
 
@@ -155,7 +158,7 @@ body {
   justify-content: center;
   gap: 10px;
   padding: 14px 22px;
-  border-radius: 999px;
+  border-radius: var(--ai-radius-btn);
   font-weight: 600;
   font-size: 0.975rem;
   line-height: 1;
@@ -1503,8 +1506,17 @@ body {
 }
 
 .ai-section--dark {
+  /* On the deep blue the accent is the light one, day and night. */
+  --ai-accent: #3db4da;
+  --ai-accent-hover: #7fd0ec;
+  --ai-on-accent: #04202b;
   background: var(--ai-dark-bg);
   color: var(--ai-dark-text);
+}
+
+.ai-section--dark .ai-btn--ghost {
+  color: var(--ai-dark-text);
+  border-color: var(--ai-dark-text-2);
 }
 
 .ai-page .ai-section--dark h2 {
@@ -1885,8 +1897,8 @@ body {
 }
 
 .ai-calc_result {
-  background: var(--ai-accent);
-  border-color: var(--ai-accent);
+  background: #0e7294;
+  border-color: #0e7294;
   color: #ffffff;
   display: flex;
   flex-direction: column;
