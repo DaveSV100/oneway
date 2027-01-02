@@ -10,6 +10,7 @@
     { "source": "/q/:path*", "destination": "https://infinistart.vercel.app/q/:path*" },
     { "source": "/auth/:path*", "destination": "https://infinistart.vercel.app/auth/:path*" },
     { "source": "/cuenta", "destination": "https://infinistart.vercel.app/cuenta" },
+    { "source": "/negocios", "destination": "https://infinistart.vercel.app/negocios" },
     { "source": "/negocios/:path*", "destination": "https://infinistart.vercel.app/negocios/:path*" },
     { "source": "/invitacion/:path*", "destination": "https://infinistart.vercel.app/invitacion/:path*" },
     { "source": "/para/:path*", "destination": "https://infinistart.vercel.app/para/:path*" },
